@@ -42,7 +42,7 @@ const PUBLICATIONS = [
   },
   {
     authors: "Heidi E. Dixon",
-    link: "https://citeseerx.ist.psu.edu/document?repid=rep1&amp;type=pdf&amp;doi=15ee55bbb6396f9b5c2c6a088b7526c954d2f884",
+    link: "https://www.cs.uoregon.edu/Reports/PHD-200412-Dixon.pdf",
     title: "Automating Pseudo-Boolean Inference withing a DPLL Framework",
     date: "2004",
     publisher: "PhD Thesis. University of Oregon",
